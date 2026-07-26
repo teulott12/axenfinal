@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Masculino | AXEN</title>
+  <link rel="stylesheet" href="../assets/css/site.css" />
+  <script src="../assets/js/data.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body data-page="catalog" data-category="masculino">
+  <div data-header></div>
+  <main class="catalog-layout">
+    <aside class="catalog-filters">
+      <div><h2>Filtros</h2></div>
+      <section class="filter-block"><strong>Tamanho</strong><div class="size-list"><button data-size="P">P</button><button data-size="M">M</button><button data-size="G">G</button><button data-size="GG">GG</button><button data-size="GGG">GGG</button></div></section>
+      <section class="filter-block"><strong>Preço</strong><span>Até <b data-price-label>R$ 500,00</b></span><input data-price-range type="range" min="50" max="500" value="500" step="10" /></section>
+      <section class="filter-block category-list"><strong>Categorias</strong><a href="./masculino.html">Oversize</a><a href="./lifestyle.html">Lifestyle</a><a href="./sale.html">Sale</a></section>
+    </aside>
+    <section class="catalog-main">
+      <header class="catalog-head"><div><span data-result-count>0 produtos</span><h1>Masculino</h1></div><select data-sort><option value="featured">Destaques</option><option value="price-asc">Menor preço</option><option value="price-desc">Maior preço</option></select></header>
+      <div class="product-grid" data-product-grid></div>
+    </section>
+  </main>
+  <div class="footer-viewport" data-footer></div>
+</body>
+</html>
